@@ -49,6 +49,8 @@ LLM | `meta-llama` |
 
 # Ticket Creation Flow
 
+```
+
 User Creates Ticket
         │
         ▼
@@ -71,7 +73,7 @@ Find Similar Tickets
         │
         ▼
 Save Ticket
-
+```
 ---
 
 ## 🔐 Authentication & User Onboarding
@@ -224,3 +226,32 @@ User Completes Registration
         ▼
 User Account Activated
 ```
+
+---
+
+# ⚙️ Installation
+
+### Clone the Repository
+
+git clone <repo-url>
+npm install
+
+### Create .env
+
+PORT=8000
+MONGO_URI=""
+SECRET_KEY=""
+DESKWERK_EMAIL="deskwerk@test.com"
+ORG_NAME="DeskWerk"
+NODE_ENV="development"
+SMTP_HOST=""
+SMTP_USER=""
+SMTP_PASS=""
+HF_TOKEN=""
+EMBED_URL="https://api-inference.huggingface.co/pipeline/feature-extraction/sentence-transformers/all-MiniLM-L6-v2"
+OpenAI_BASE_URL="https://router.huggingface.co/v1"
+suggestionModel="meta-llama/Llama-3.1-8B-Instruct:novita"
+embeddingModel="sentence-transformers/all-MiniLM-L6-v2"
+
+### Run server
+npm start
